@@ -27,11 +27,11 @@
   display: block;
 }
 .card-r img{
-  display: none;
+  display: block;
 }
 
 .fiter-button:hover{
-  background-color: #000;
+  background-color: #000000;
   color: white;
   transition: .3s ease;
 }
