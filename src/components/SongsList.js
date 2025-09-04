@@ -5,7 +5,7 @@ import greyfavIcon from '../assets/favourite-grey.png'
 import downAr from '../assets/down-arrow.png';
 import delIcon from '../assets/cancel.png'
 
-export const SongsList = () => {
+export const SongsList = (props) => {
     // Add 'favourite' property to each song
     const [allSongs, setAllSongs] = React.useState([
         { id: "1", image: "", title: "Mann Mera", artist: "Shakeel", favourite: false },
@@ -40,7 +40,7 @@ export const SongsList = () => {
         <div className='flex flex-col items-center'>
             <div className="song-grid w-full">
                 <div className="flex justify-between">
-                    <h1 className='flex justify-item-start w-[100%] text-[35px] ml-[2rem]'>Songs <p className='mt-5 ml-3'><img src={downAr} alt="" /></p></h1>
+                    <h1 className='flex justify-item-start w-[100%] text-[35px] ml-[2rem]'>{props.title} <p className='mt-5 ml-3'><img src={downAr} alt="" /></p></h1>
                     <span className='ml-[2rem] flex mr-10'>
                         <button
                             className={`fiter-button w-[6rem] rounded-xl border-2 border-black p-2 mr-2 ${view === 'all' ? 'bg-black text-white' : ''}`}
